@@ -1,0 +1,6 @@
+﻿config.php
+*_backup.php
+.DS_Store
+.vscode/
+*.tmp
+*.log
